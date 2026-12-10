@@ -105,7 +105,7 @@ export default function Landing() {
           </div>
 
           {/* Stats row */}
-          <div className="flex gap-8 mt-10">
+          {/*<div className="flex gap-8 mt-10">
             {[
               { value: "500+", label: "Active Learners" },
               { value: "200+", label: "Skills Listed" },
@@ -117,7 +117,7 @@ export default function Landing() {
               </div>
             ))}
           </div>
-        </div>
+        </div>*/}
 
         {/* Right illustration */}
         <div className="flex-1 flex justify-center">
