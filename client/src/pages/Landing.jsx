@@ -116,8 +116,8 @@ export default function Landing() {
                 <div className="text-xs text-gray-400 mt-0.5">{label}</div>
               </div>
             ))}
-          </div>
-        </div>*/}
+          </div>*/}
+        </div>
 
         {/* Right illustration */}
         <div className="flex-1 flex justify-center">
